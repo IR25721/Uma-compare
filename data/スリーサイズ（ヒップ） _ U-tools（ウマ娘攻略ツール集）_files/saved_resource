@@ -1,0 +1,43 @@
+
+var ftGUID_7986383="6518C8962BF0F9";
+var ftConfID_7986383="0";
+var ftParams_7986383="ft_custom=6hMZfN1QQGbaUEJKwxAaWbseFSvbZtaGPZ4=&ftOBA=1&ft_domain=xn--gck1f423k.xn--1bvt37a.tools&ft_ifb=1&ft_agentEnv=0&ft_referrer=https%3A%2F%2Fxn--gck1f423k.xn--1bvt37a.tools%2F&gdpr=0&ftClick=https://adclick.g.doubleclick.net/aclk?sa=L&ai=C7TZQDOKOafr4DOfA0-kP7sWtcIjvqPRc3r23lq8BwI23ARABIOyP1hdgiavThKwUyAEJ4AIAqAMByAMCqgSoAk_QZn9P-ynhebV3ygfxjDfAdzejv8_2bpsLdaHM5eAifKrnob9rwivM17yq6CETf66qiwSod7plM0KtSOf-8oRsgpNQQZu7T003ZNCN7YQxnoQJPLkhcyNE1CXu7EgZxHCxEcyZdYZwd13qR3nPlnUa2BEQeGOF7Frw2dXRrwcVpkQ_i_rGz6hA5szVRybeF7Er0137DOO1M5xybYGw2cW-ISuv9D2YB0byPlT-Rf2E_JT14rCK-bqGOZYEPKwVw4jWiu-piiM-lfehMlYShIFeiwxM-VKsMO2QDsmy7JryqFEH2OifLPDEVA_OAcVXHjSSFqn7N1dDzy190AJDCRUmb9jzmp8UDA2iswNFI6M_wmi8dlu_IOI0ntuR7ruzzPTWOmlQTgdM4AQBgAaL2YSbuq-u7LwBoAYhiAcBkAcCqAeT2LECqAeU2LECqAeV2LECqAemvhuoB5bYG6gHqpuxAqgH_56xAqgH35-xAqgHrb6xAqgHv9OxAtgHANIILhACMgiAgICAgICACDoSn9CAgICABIDAgICAoKiAAqgBSL39wTpY_fLZxYfWkgP6CwIIAYAMAaoNAkpQ4g0TCPad2sWH1pIDFWfgNAcd7mILDuoNEwjyjtvFh9aSAxVn4DQHHe5iCw6IDv___________wHQFQGAFwGyFygYDCoiLzIyNTk4Njk2NzUwL3VtYV9oZWFkZXJfcmVjdGFuZ2xlMlABqhgvCfyp8dIEoQNBEiIvMjI1OTg2OTY3NTAvdW1hX2hlYWRlcl9yZWN0YW5nbGUyGAE&num=1&cid=CAQSpwEA56J1eYJicb-D1ileC1vrpyYucnn5KMZEXbZXFIjMiW7faXeXuhsmmetyOhRpWY1MawYS7_4w7h62-PtmZlIeKETQ4Pm7bSQEdWU-NsifZ8k8FmOoG76lfu5Mr0cZrSANRB875Cl_LnDwsAe_iry-iC3FcQMA989sMsZ4OnjMiIIPG7pRN4oX_PVlIy7cwn7ZEDRt_DHpIYED7pzhYxXM-XcygRJ9_xgBIAg&sig=AOD64_2MBvlDcZvoNmgWSMj0kAhJPvUe8g&client=ca-pub-1931365961263544&adurl=https://exch.quantserve.com/r?&a=p-1RYxePXT9bCS2&labels=_qc.clk,_click.adserver.rtb,_click.rand.664150699&rtbip=103.229.8.253&rtbdata2=EAA6J2h0dHBzOi8veG4tLWdjazFmNDIzay54bi0tMWJ2dDM3YS50b29sc1ooMl9jYWxkMzRHWlhBckU3RDNQWUh3OW5fU01EQV9raVUzdnhPei16doABq8XYvAK6ARtDQUVTRUdvRW9EeDNmUlNKUTl2ajlJM0RiMknAAaiiDMgBtYCMscUz2gEWYTRob1Z3MXVRdzNZSDdrSjA5ZDhQQbACCMgCANACzuGG-_if98ypAegCggHyAg4IggEQ0_iL5b6Nw4T8AfICDwjHhyMQ_eeci9yp15DxAfgCAIoDFjAucHViLTE5MzEzNjU5NjEyNjM1NDSYAwCoAwCyAwSFE6kAugMSCfNJRyXTVpKeEZnIjHsIaU2SwgMSCVRAUsmIz-WmETBwSDOUL6uwyAOCgMCCAdgDq8XYvALiAw9wLTFSWXhlUFhUOWJDUzLqAwYIrAIQ-gHyAwg1MjUtMDA1OPgDAIAE4jSKBAI3N5oEEglVT5b2khZD0xG-aZz723pnmqIEEgnzSUcl01aSnhGZyIx7CGlNkqoEEgnzSUcl01aSnhGZyIx7CGlNkrgE0AXQBBjyBAJKUIAFAZAFAbAFALgFAMAFq8XYvALIBfmSqgTSBQYIBBACGAfoBQWaBhQKEgloS-n0NGClIhGX0hu54sCnkqAGAKgGi-zbrQm1Bl0RCTm6BkUKAkpQEgIyNRjC9hciB2t1c2F0c3UqCDUyNS0wMDU4OhhyaXRzdW1laWthbiUyMHVuaXZlcnNpdHmiAQluaWMuYWQuanDJBlQwAjWYPYYQ8QYACAI1mD2GEPgGAYAHAIoHEglUQFLJiM_lphEwcEgzlC-rsLAH6sSyBLgHmpn9BNgHBA&redirecturl3=&cachebuster=566015.8203448206";
+var ftKeyword_7986383="";
+var ftCustom_7986383="6hMZfN1QQGbaUEJKwxAaWbseFSvbZtaGPZ4=";
+var ftSection_7986383="";
+var ftSegment_7986383="";
+var ftSegmentList_7986383=[];
+var ftRuleMatch_7986383="0";
+var ftTimestamp_7986383="1770971670";
+var ftGeoC2_7986383="jp";
+var ftGeoState_7986383="27";
+var ftGeoCity_7986383="ibaraki";
+var ftISP_7986383="ritsumeikan university";
+var ftSpeed_7986383="t1";
+var ftConnType_7986383="wifi";
+var ftDMA_7986383="392002";
+var ftLong_7986383="135.56";
+var ftLat_7986383="34.81";
+var ftPostal_7986383="567-0871";
+var ftTimeZone_7986383="+900";
+var ftMobileCarrier_7986383="";
+var ftImp7986383 = {};
+ftImp7986383.privacy = "x";
+ftImp7986383.guidAge = "100";
+ftImp7986383.impID = "60F81985-9209-F4DB-C189-4BABE4DE1FD4";
+ftImp7986383.duid = "FT:6518C8962BF0F9";
+
+ftImp7986383.ft_tpplid = "";
+ftImp7986383.ft_c = {};
+ftImp7986383.gdpr = "0";
+ftImp7986383.gdpr_consent = "";
+ftImp7986383.gdpr_pd = "";
+ftImp7986383.oob_consent = "";
+ftImp7986383.gdprStoredConsent = "";
+ftImp7986383.us_privacy = "";
+ftImp7986383.gpc = "";
+
+ftImp7986383.jsAppend = "1";
+var ftCreativeId_7986383 = "4720997";
+(function(){var tag=document.getElementById("ft_servedby_7986383")||function(s){return s[s.length-1]}(document.getElementsByTagName("script")),js=document.createElement("script");js.src="https://ajs-assets.ftstatic.com/ftUtils.js";js.id="ftscript_m7986383";js.setAttribute("name","ftscript_m7986383");tag.parentNode.insertBefore(js,tag)})();window.fTChecker=window.fTChecker||function(id){if(!id)return false;id=""+id;if(window.hasOwnProperty("ftUtils")){window["ft"+id]=Object.assign({},window.ftUtils.common);window["ft"+id].getBannerConfig(id)}else(function(id){window.setTimeout(function(){window.fTChecker(id)},50)})(id)};window.fTChecker("7986383");
+

@@ -1,0 +1,6 @@
+@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/l/font?kit=-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj757Av1e_KCMX8F3nwUTMpr-R14_PcZihaSLujVzkLL7pnjrqzHBB7KgqCh4wFlJFtMMQ06ahX5Ahirh5-TrN6Hll-PR_-g7Ngf4Jmo8E_55pfyZTLcF_gdpOzb7xF30grWlAUDFumtc1rqBhAw&skey=72472b0eb8793570&v=v56) format('woff2');
+}
